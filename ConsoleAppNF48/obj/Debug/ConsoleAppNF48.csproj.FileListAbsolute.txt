@@ -1,0 +1,7 @@
+C:\tmp\net 4.8.1\ConsoleAppNF48\ConsoleAppNF48\bin\Debug\ConsoleAppNF48.exe.config
+C:\tmp\net 4.8.1\ConsoleAppNF48\ConsoleAppNF48\bin\Debug\ConsoleAppNF48.exe
+C:\tmp\net 4.8.1\ConsoleAppNF48\ConsoleAppNF48\bin\Debug\ConsoleAppNF48.pdb
+C:\tmp\net 4.8.1\ConsoleAppNF48\ConsoleAppNF48\obj\Debug\ConsoleAppNF48.csproj.AssemblyReference.cache
+C:\tmp\net 4.8.1\ConsoleAppNF48\ConsoleAppNF48\obj\Debug\ConsoleAppNF48.csproj.CoreCompileInputs.cache
+C:\tmp\net 4.8.1\ConsoleAppNF48\ConsoleAppNF48\obj\Debug\ConsoleAppNF48.exe
+C:\tmp\net 4.8.1\ConsoleAppNF48\ConsoleAppNF48\obj\Debug\ConsoleAppNF48.pdb
